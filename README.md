@@ -128,58 +128,87 @@ A comprehensive web-based application for managing college sports and extracurri
 ```
 gymkhana-management-system/
 │
-├── 📄 index.html              # Landing page
-├── 📄 connect.php             # Database connection
-├── 📄 style.css               # Main stylesheet
-├── 📄 script.js               # JavaScript functions
+├── 📄 README.md               # Project documentation
 │
-├── 📂 Student Module/
+├── 📂 public/                 # Public facing pages
+│   ├── index.html             # Landing page
+│   ├── loginHome.html         # Login selection page
+│   ├── contact.html           # Contact form
+│   └── mailProgram.html       # Mail program page
+│
+├── 📂 student/                # Student module
 │   ├── userSignup.php         # Student registration
 │   ├── userLogin.php          # Student login
 │   ├── studentDashboard.php   # Student dashboard
 │   ├── gameRegistration.php   # Game registration form
+│   ├── gameRegistration_display.php
 │   ├── studentchange_password.php
 │   ├── forgotPass.php
+│   ├── studentInfo.php
+│   ├── selectGame.php
 │   └── student_logout.php
 │
-├── 📂 Faculty Module/
+├── 📂 faculty/                # Faculty module
 │   ├── facultySignup.php      # Faculty registration
 │   ├── facultyLogin.php       # Faculty login
 │   ├── facultyDashboard.php   # Faculty dashboard
-│   ├── finalStudents.php      # Select students
-│   ├── facultySelectedStu.php # Finalize selection
+│   ├── facultyHome.html       # Faculty home page
+│   ├── finalStudents.php      # Select students for tournament
+│   ├── facultySelectedStu.php # Handle student selection
+│   ├── faculty_selectedFinalStu.php
+│   ├── finalFaculty.php
+│   ├── finalstudentinfo.php
+│   ├── finalStu_game.php
 │   ├── achievement.php        # Record achievements
+│   ├── facultyinfo.php
+│   ├── facultychange_password.php
+│   ├── facultyforgot_pass.php
 │   └── facultylogout.php
 │
-├── 📂 Admin Module/
+├── 📂 admin/                  # Admin module
 │   ├── admin_dashboard.html   # Admin dashboard
 │   ├── admin_login.php        # Admin login
 │   ├── admin_schedule.php     # Schedule tournaments
 │   ├── admininfo.php
-│   └── adminlogout.php
+│   ├── adminforgot_pass.php
+│   ├── adminlogout.php
+│   ├── backup.php             # Database backup
+│   ├── registeredStudents.php # View all students
+│   ├── displayFacultyInfo.php # View all faculty
+│   ├── requirement.php        # Tournament requirements
+│   ├── tournamentinfo.php
+│   ├── tournamentreqInfo.php
+│   └── tournamentresultInfo.php
 │
-├── 📂 Display Pages/
+├── 📂 display/                # Display/View pages
 │   ├── display.php
 │   ├── achievement_display.php
-│   ├── gameRegistration_display.php
-│   ├── scheduling_display.php
-│   └── requirement_display.php
+│   ├── display_final_students.php
+│   ├── image_display.php
+│   ├── requirement_display.php
+│   └── scheduling_display.php
 │
-├── 📂 Assets/
+├── 📂 includes/               # Shared PHP files
+│   ├── connect.php            # Database connection
+│   ├── mail.php               # PHPMailer configuration
+│   └── indexMail.php          # Mail handling
+│
+├── 📂 assets/                 # Static assets
 │   ├── css/
-│   │   └── animate.css
+│   │   ├── style.css          # Main stylesheet
+│   │   └── animate.css        # Animation styles
 │   ├── js/
+│   │   ├── script.js          # Main JavaScript
 │   │   ├── dashboardScript.min.js
 │   │   ├── scrollIt.min.js
 │   │   └── wow.min.js
-│   ├── images/
-│   └── upload/
+│   └── images/                # Image assets
 │
 ├── 📂 phpmailer/              # PHPMailer library
 │   ├── src/
 │   └── language/
 │
-└── 📄 backup.php              # Database backup
+└── 📂 upload/                 # User uploads
 ```
 
 ---

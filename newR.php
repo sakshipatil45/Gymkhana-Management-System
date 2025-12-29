@@ -7,7 +7,7 @@ $user_id = $_SESSION['roll'];
 // Check if the form is submitted
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   // Connect to your database (replace with your database credentials)
-  include('connect.php');
+  include('includes/connect.php');
   // Check connection
   if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);

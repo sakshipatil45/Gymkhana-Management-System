@@ -1,7 +1,7 @@
 <?php
 
 // Sample database connection parameters
-include('connect.php');
+include('includes/connect.php');
 
 // Check connection
 if ($conn->connect_error) {

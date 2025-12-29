@@ -163,7 +163,7 @@
       </footer>
     </html>
     <?php
-include('connect.php');
+include('includes/connect.php');
 
 if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
